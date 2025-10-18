@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ávila Trekking Tours</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="https://upload.wikimedia.org/wikipedia/commons/e/e0/Carrito-de-compra.png" type="image/x-icon">
+</head>
+<body>
+
+    <header>
+        <h1>Ávila Trekking Tours</h1>
+        <div class="carrito-icon-container">
+            <span class="contador-items hidden">0</span>
+            <img src="img/carrito.png" alt="Carrito de Compras" class="carrito-icon">
+        </div>
+    </header>
+
+    <div id="notificacion" class="notificacion"></div>
+
+    <main id="tours-container">
+    </main>
+
+    <div id="modal-detalles" class="modal">
+        <div class="modal-contenido">
+            <span class="cerrar-modal">&times;</span>
+            
+            <div class="modal-header-visual">
+                <img id="modal-imagen" src="" alt="Imagen del Tour">
+                <h2 id="modal-titulo"></h2>
+            </div>
+            <p id="modal-descripcion"></p>
+            <p>Duración: <strong id="modal-duracion"></strong></p>
+            <p>Fechas Disponibles: <strong id="modal-fechas"></strong></p>
+        </div>
+    </div>
+
+    <aside id="carrito-panel" class="carrito-panel">
+        <h2>Mi Carrito</h2>
+        <ul id="lista-carrito">
+        </ul>
+        <div class="total-container">
+            <h3>Total: <span id="carrito-total">0</span> $</h3>
+            <button id="btn-confirmar-reserva">Confirmar Reserva</button>
+        </div>
+    </aside>
+
+    <script src="app.js"></script>
+</body>
+</html>
